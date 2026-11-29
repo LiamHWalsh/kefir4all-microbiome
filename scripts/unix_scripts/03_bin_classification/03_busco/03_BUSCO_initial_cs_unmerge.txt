@@ -1,0 +1,60 @@
+#####################################################################################################################################################################################################
+# Determine the quailityof each MAG assembled in phase 1 of the kefir4all study with the Busco module
+#####################################################################################################################################################################################################
+cd /data/Food/analysis/R6564_NGS/kefir4all/scripts/03_MAG_classification
+#emacs 03_busco_bins_initial_cs_bins_unmerged.sh 
+############################
+#!/bin/sh
+#SBATCH --error 03_errBUSCO_initial_cs_bins_unmerged
+#SBATCH --output 03_outBUSCO_initial_cs_bins_unmerged
+#SBATCH --job-name 03_BUSCO_initial_cs_bins_unmerged
+#SBATCH -p Priority,Background
+#SBATCH -N 1
+#SBATCH --cpus-per-task=40
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=your.email@example.org
+
+
+
+cd /data/Food/analysis/R6564_NGS/kefir4all/03_MAG_classification/03_busco2/02_metawrap_unmerged/
+
+module load busco/5.1.2
+
+busco -i /data/Food/analysis/R6564_NGS/kefir4all/02_assembly/02_metawrap/02_metawrap_unmerged/initial_cs_bins/ -o initial_cs_bins -m genome -- --auto-lineage-euk --cpu $SLURM_CPUS_PER_TASK
+
+module unload busco/5.1.2
+
+
+
+#####################################################################################################################################################################################################
+# Move all seperate busco outputs into one folder 
+#####################################################################################################################################################################################################
+# can run anywhere on the cluster 
+############################
+ls /data/Food/analysis/R6564_NGS/kefir4all/03_MAG_classification/03_busco2/02_metawrap_unmerged/initial_cs_bins/
+emacs move_initial_cs_bins_unmerge.sh
+
+#!/bin/sh
+#SBATCH --error 03_err_move_initial_cs_bins_unmerge
+#SBATCH --output 03_out_move_initial_cs_bins_unmerge
+#SBATCH --job-name 03_move_initial_cs_bins_unmerge
+#SBATCH -p Priority,Background
+#SBATCH -N 1
+#SBATCH --cpus-per-task=4
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=your.email@example.org
+
+
+mkdir /data/Food/analysis/R6564_NGS/kefir4all/03_MAG_classification/03_busco2/eukaryota_output/02_metawrap_unmerged/initial_cs_bins/
+
+
+for item in $(find /data/Food/analysis/R6564_NGS/kefir4all/03_MAG_classification/03_busco2/02_metawrap_unmerged/initial_cs_bins/ -type d -name "*run_eukaryota_odb10")
+  do
+
+new_name=$(echo "$item" | sed 's/\/data\/Food\/analysis\/R6564_NGS\/kefir4all\/03_MAG_classification\/03_busco2\/02_metawrap_unmerged\/initial_cs_bins\///g' | sed 's/\/auto_lineage\/run_eukaryota_odb10//g' | sed 's/.fa//g' )
+
+cp "$item"/short_summary.txt /data/Food/analysis/R6564_NGS/kefir4all/03_MAG_classification/03_busco2/eukaryota_output/02_metawrap_unmerged/initial_cs_bins/"$new_name".txt
+
+done
+
+
