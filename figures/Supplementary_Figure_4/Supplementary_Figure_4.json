@@ -1,0 +1,16 @@
+{
+  "figure": "Supplementary_Figure_4.pdf",
+  "created_utc": "2026-11-13T20:33:11Z",
+  "width_mm": 260,
+  "height_mm": 240,
+  "seed": null,
+  "source_file": "/home/rstudio/kefir4all/data/04_metacache_total_full_profile.csv",
+  "source_sha256": "5858df4d5788159ef8b6927836f64e1ef685447c647c8b9ed92bfdac6b471421",
+  "repo_commit": null,
+  "repo_uncommitted_changes": null,
+  "versions": {
+    "R": "4.4.2",
+    "ggplot2": "4.0.3",
+    "ggstatsplot": "0.13.0"
+  }
+}

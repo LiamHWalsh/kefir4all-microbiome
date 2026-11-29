@@ -1,0 +1,17 @@
+group,sample_type,n_samples
+Control,All,12
+Control,Extraction control,1
+Control,Medium control,10
+Control,Water kefir liquid,1
+Household (wk01-wk21),All,408
+Household (wk01-wk21),Milk kefir grain,95
+Household (wk01-wk21),Milk kefir liquid,91
+Household (wk01-wk21),Water kefir grain,115
+Household (wk01-wk21),Water kefir liquid,107
+Household participants,Milk kefir,23
+Household participants,Water kefir,25
+T0 laboratory,All,34
+T0 laboratory,Milk kefir grain,1
+T0 laboratory,Milk kefir liquid,13
+T0 laboratory,Water kefir grain,5
+T0 laboratory,Water kefir liquid,15

@@ -1,0 +1,16 @@
+{
+  "figure": "Supplementary_Figure_2.pdf",
+  "created_utc": "2026-11-15T09:24:28Z",
+  "width_mm": 400,
+  "height_mm": 470,
+  "seed": null,
+  "source_file": "/home/rstudio/kefir4all/data/mech_total_resistome.csv",
+  "source_sha256": "9d535ab15152632c93e1ab89677bfe22c7da316201b2aac37cfc122ddedceb89",
+  "repo_commit": null,
+  "repo_uncommitted_changes": null,
+  "versions": {
+    "R": "4.4.2",
+    "ggplot2": "4.0.3",
+    "ggstatsplot": "0.13.0"
+  }
+}

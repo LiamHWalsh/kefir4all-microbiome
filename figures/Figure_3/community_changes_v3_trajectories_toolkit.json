@@ -1,0 +1,16 @@
+{
+  "figure": "community_changes_v3_trajectories_toolkit.pdf",
+  "created_utc": "2026-11-07T17:14:55Z",
+  "width_mm": 431.8,
+  "height_mm": 254,
+  "seed": 20260916,
+  "source_file": null,
+  "source_sha256": null,
+  "repo_commit": null,
+  "repo_uncommitted_changes": null,
+  "versions": {
+    "R": "4.4.2",
+    "ggplot2": "4.0.3",
+    "ggstatsplot": "0.13.0"
+  }
+}

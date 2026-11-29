@@ -1,0 +1,16 @@
+{
+  "figure": "Figure_4_full.pdf",
+  "created_utc": "2026-11-06T23:29:09Z",
+  "width_mm": 393.7,
+  "height_mm": 514.35,
+  "seed": null,
+  "source_file": "/home/rstudio/kefir4all/data/04_metacache_total_species_profile.csv",
+  "source_sha256": "1577729d02d49314d8bd08fda7b947c5c008899d9a6dacefbb5f50e45473f3c3",
+  "repo_commit": null,
+  "repo_uncommitted_changes": null,
+  "versions": {
+    "R": "4.4.2",
+    "ggplot2": "4.0.3",
+    "ggstatsplot": "0.13.0"
+  }
+}

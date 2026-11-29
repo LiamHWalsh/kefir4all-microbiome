@@ -1,0 +1,16 @@
+{
+  "figure": "Supplementary_Figure_1.pdf",
+  "created_utc": "2026-11-13T20:25:04Z",
+  "width_mm": 210,
+  "height_mm": 353.2,
+  "seed": null,
+  "source_file": "/home/rstudio/kefir4all/data/functional/superfocus_p3.csv",
+  "source_sha256": "5010a350b652fda82334b0cecb3d469e5998c3e16852131f7da0fcc0424768a1",
+  "repo_commit": null,
+  "repo_uncommitted_changes": null,
+  "versions": {
+    "R": "4.4.2",
+    "ggplot2": "4.0.3",
+    "ggstatsplot": "0.13.0"
+  }
+}

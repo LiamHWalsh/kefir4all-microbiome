@@ -1,0 +1,26 @@
+species	category	n_related	n_comparisons	pct_related	kefir_type
+Acetobacter fabarum	Milk.kefir	6972	6972	100	Milk kefir
+Acetobacter orientalis	Milk.kefir	600	600	100	Milk kefir
+Lactobacillus kefiranofaciens	Milk.kefir	20880	20880	100	Milk kefir
+Lactococcus raffinolactis	Milk.kefir	930	930	100	Milk kefir
+Lentilactobacillus kefiri	Milk.kefir	37056	37056	100	Milk kefir
+Lactobacillus helveticus	Milk.kefir	5852	6278	93.21439949028353	Milk kefir
+Leuconostoc mesenteroides	Milk.kefir	3488	4290	81.3053613053613	Milk kefir
+Lactococcus lactis	Milk.kefir	2944	11040	26.666666666666668	Milk kefir
+Lactococcus cremoris	Milk.kefir	1005	8418	11.938702779757662	Milk kefir
+Acetobacter syzygii	Water.kefir	15252	15252	100	Water kefir
+Bifidobacterium aquikefiri	Water.kefir	6006	6006	100	Water kefir
+Komagataeibacter hansenii	Water.kefir	1332	1332	100	Water kefir
+Lentilactobacillus hilgardii	Water.kefir	49952	49952	100	Water kefir
+Liquorilactobacillus satsumensis	Water.kefir	41412	41412	100	Water kefir
+Schleiferilactobacillus perolens	Water.kefir	812	812	100	Water kefir
+Zymomonas mobilis	Water.kefir	9506	9506	100	Water kefir
+Acetobacter malorum	Water.kefir	8762	9702	90.31127602556174	Water kefir
+Acetobacter indonesiensis	Water.kefir	32	56	57.142857142857146	Water kefir
+Lacticaseibacillus paracasei	Water.kefir	23383	41412	56.46430986187578	Water kefir
+Gluconobacter albidus	Water.kefir	270	506	53.359683794466406	Water kefir
+Liquorilactobacillus ghanensis	Water.kefir	2876	6642	43.300210779885575	Water kefir
+Acetobacter persici	Water.kefir	228	600	38	Water kefir
+Gluconobacter cerinus	Water.kefir	530	2162	24.514338575393154	Water kefir
+Acinetobacter johnsonii	Water.kefir	8	90	8.88888888888889	Water kefir
+Gluconobacter oxydans	Water.kefir	374	4590	8.148148148148149	Water kefir

@@ -1,0 +1,16 @@
+{
+  "figure": "Supplementary_Figure_5.pdf",
+  "created_utc": "2026-11-13T20:34:32Z",
+  "width_mm": 300,
+  "height_mm": 230,
+  "seed": null,
+  "source_file": "/home/rstudio/kefir4all/data/instrain_genome_species_primary_data_v4.csv",
+  "source_sha256": "85e13e1962a367e70416b35e196c33bde2f4a751a39b0e2d1402bb3cdba4d221",
+  "repo_commit": null,
+  "repo_uncommitted_changes": null,
+  "versions": {
+    "R": "4.4.2",
+    "ggplot2": "4.0.3",
+    "ggstatsplot": "0.13.0"
+  }
+}

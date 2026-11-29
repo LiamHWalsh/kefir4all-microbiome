@@ -1,0 +1,17 @@
+{
+  "figure": "Extended_Data_Figure_3.pdf",
+  "created_utc": "2026-11-13T20:00:59Z",
+  "width_mm": 300,
+  "height_mm": 170,
+  "seed": null,
+  "source_file": "/home/rstudio/kefir4all/data/ndb.csv.gz",
+  "source_sha256": "961d7d01bfbf3b02fa4b7801f65711de13df80a5bfd3569737ef1350f8d9a0ee",
+  "repo_commit": null,
+  "repo_uncommitted_changes": null,
+  "versions": {
+    "R": "4.4.2",
+    "ggplot2": "4.0.3",
+    "ggstatsplot": "0.13.0"
+  },
+  "related_ani_threshold": 0.99
+}
