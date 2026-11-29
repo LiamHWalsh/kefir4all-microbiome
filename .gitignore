@@ -1,0 +1,39 @@
+.Rhistory
+.Rproj.user/
+*.Rproj
+.DS_Store
+
+# Participant-identifying citizen-scientist metadata -- never committed to this public repo.
+data/private/
+
+# Scratch files and default R graphics output.
+.ed3_probe.R
+Rplots.pdf
+
+# Figure files from earlier runs under names the scripts no longer write; OneDrive restores them.
+figures/Extended_Data_Figure_3/Extended_Data_Figure_3_provenance.json
+figures/Extended_Data_Figure_3/Extended_Data_Figure_3_provenance.pdf
+figures/Extended_Data_Figure_3/Extended_Data_Figure_3_provenance.png
+figures/Supplementary_Figure_1/Supplementary_Figure_1_superfocus_t0.pdf
+figures/Supplementary_Figure_1/Supplementary_Figure_1_superfocus_t0.tiff
+figures/Supplementary_Figure_1/Supplementary_Figure_1_superfocus_t0_provenance.json
+figures/Supplementary_Figure_1/Supplementary_Figure_1_superfocus_t0_provenance.pdf
+figures/Supplementary_Figure_1/Supplementary_Figure_1_superfocus_t0_provenance.png
+figures/Supplementary_Figure_2/resistome_figure.tiff
+figures/Supplementary_Figure_2/resistome_figure_provenance.json
+figures/Supplementary_Figure_2/resistome_figure_provenance.pdf
+figures/Supplementary_Figure_2/resistome_figure_provenance.png
+figures/Supplementary_Figure_4/Supplementary_Figure_4_mantel_gower.pdf
+figures/Supplementary_Figure_4/Supplementary_Figure_4_mantel_gower.tiff
+figures/Supplementary_Figure_4/Supplementary_Figure_4_mantel_gower_toolkit.json
+figures/Supplementary_Figure_4/Supplementary_Figure_4_mantel_gower_toolkit.pdf
+figures/Supplementary_Figure_4/Supplementary_Figure_4_mantel_gower_toolkit.png
+figures/Supplementary_Figure_5/Supplementary_Figure_5_instrain_metrics.pdf
+figures/Supplementary_Figure_5/Supplementary_Figure_5_instrain_metrics.tiff
+figures/Supplementary_Figure_5/Supplementary_Figure_5_instrain_metrics_toolkit.json
+figures/Supplementary_Figure_5/Supplementary_Figure_5_instrain_metrics_toolkit.pdf
+figures/Supplementary_Figure_5/Supplementary_Figure_5_instrain_metrics_toolkit.png
+
+# Plot data written by 04_supp_mantel_gower.R and 06_supp_instrain_pointrange.R; regenerated, not tracked.
+output_reviewed/04_taxonomic_profiling/Supplementary_Figure_4_mantel_gower_data.csv
+output_reviewed/06_strain_profiling/Supplementary_Figure_5_instrain_metrics_data.csv
